@@ -1,4 +1,4 @@
-# Ledger — Personal Expense Tracker
+# Ledger - Personal Expense Tracker
 
 Project #003 of a daily GitHub portfolio challenge. A lightweight, local desktop application for tracking personal income and expenses, with a dark navy dashboard and no external Python dependencies.
 
@@ -84,19 +84,15 @@ Optional display-required GUI smoke check:
 python -m tests.gui_smoke
 ```
 
-This opens temporary windows, checks all four pages with empty and populated records, renders charts, applies a filter, opens the editor, and resizes to 1366×768 and 1000×640. It exits automatically and uses isolated temporary data.
+This opens temporary windows, checks all four pages with empty and populated records, renders charts, applies a filter, opens the editor, and resizes to 1366x768 and 1000x640. It exits automatically and uses isolated temporary data.
 
 Validation on November 26, 2026, using Python 3.14.7 on Windows: **24 tests passed, 0 failures, 0 errors**. The GUI smoke check also passed. The overview and transaction pages were visually inspected with fictional data.
 
 ## Screenshots
 
-No screenshot links are included until real image files are added. To create portfolio screenshots without exposing personal data:
+### Application Dashboard
 
-```powershell
-python -m tests.gui_preview
-```
-
-This shows clearly fictional records in an isolated temporary database. Navigate to Overview, Transactions, or Insights, then capture the application window with your operating system's screenshot tool. Save images inside a `screenshots` directory in this project. Close the preview normally to remove its temporary data. Add relative README image links only after the corresponding files exist. The normal app remains empty until you add your own records.
+![Personal Expense Tracker Dashboard](docs/screenshots/dashboard.png)
 
 ## Architecture
 
@@ -120,7 +116,7 @@ tests/
 - Single currency label with two decimal places; no exchange rates, mixed currencies, or automatic conversion.
 - No recurring payments, budgets, accounts, CSV import, undo, bank synchronization, or automatic backups.
 - Monthly charts skip months with no records and show at most six recorded months. Category charts show all recorded expenses.
-- Tk appearance and scaling depend on the operating system and display settings. A desktop display with Tk support is required. Designed for 1366×768 at normal scaling; smaller usable areas or unusually large system fonts may require resizing or table scrolling.
+- Tk appearance and scaling depend on the operating system and display settings. A desktop display with Tk support is required. Designed for 1366x768 at normal scaling; smaller usable areas or unusually large system fonts may require resizing or table scrolling.
 - SQLite's built-in case folding is primarily ASCII; description search is not full Unicode linguistic search.
 
 This project does not automatically commit, push, deploy, or publish anything.
