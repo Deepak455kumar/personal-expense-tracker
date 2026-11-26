@@ -1,0 +1,33 @@
+# Local financial data and database sidecars
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.csv
+*.log
+
+# Python, editors, and temporary or backup files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+~$*
+.pytest_cache/
+.coverage
+htmlcov/
+.test-*/
+
+.test-preview-*/
